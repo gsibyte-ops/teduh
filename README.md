@@ -2,15 +2,18 @@
 
 Aplikasi pendamping ibadah, kesehatan, dan disiplin harian lintas platform (**Windows Desktop** & **Android**) yang ringan, **100% offline-ready**, dan bertema **Optical Liquid Glass**.
 
-## Unduh Rilis Resmi (`v1.0.0`)
+## Unduh Rilis Resmi (`v1.0.1`)
 
 Buka halaman **[Releases](https://github.com/gsibyte-ops/teduh/releases/latest)** untuk mengunduh:
 
 | Platform | File | Ukuran | Catatan |
 | --- | --- | --- | --- |
-| **Windows 10/11 (64-bit)** | `Teduh-Setup-1.0.0-Windows-x64.exe` | ~138.6 MB | Installer GUI native (default `D:\Teduh`, System Tray auto-start, uninstaller aman) |
-| **Android 8.0+ (ARM 32/64-bit)** | `Teduh-1.0.0-Android.apk` | ~40.7 MB | Ditandatangani dengan sertifikat rilis RSA 4096-bit, Mode Ringan 60fps bawaan (ramah RAM 4 GB) |
+| **Windows 10/11 (64-bit)** | `Teduh-Setup-1.0.1-Windows-x64.exe` | 138.6 MB | Installer GUI native (default `D:\Teduh`, System Tray auto-start, uninstaller aman) |
+| **Android 8.0+ (ARM 32/64-bit)** | `Teduh-1.0.1-Android.apk` | 40.8 MB | Ditandatangani dengan sertifikat rilis RSA 4096-bit, Mode Ringan 60fps bawaan (ramah RAM 4 GB) |
 | **Verifikasi Integritas** | `SHA256SUMS.txt` | — | Checksum SHA-256 resmi kedua berkas |
+| **Panduan & Lisensi** | `PANDUAN-INSTALASI-TEDUH.txt`, `LICENSE.txt` | — | Langkah instalasi lengkap & ketentuan penggunaan |
+
+**Mirror Alternatif (Google Drive):** [Unduh Teduh v1.0.1 via Google Drive](https://drive.google.com/drive/folders/1eMFb6fI-rK6kKp6TObYXq2uPbW1Gsh5m?usp=sharing) — berkas identik; cocokkan SHA-256 di bawah.
 
 ## Fitur Utama
 - **Adzan Lock & Suara Adzan 100% Offline**: Jadwal sholat akurat standar **Kemenag RI** (Subuh 20°, Isya 18°, Ashar Syafi'i, Ihtiyat +2 menit, Imsak −10 menit). Suara Adzan Subuh khusus (*Mishary Rashid Al-Afasy* dengan *"Ash-shalatu khairum minan naum"*) & Adzan Reguler (*Makkah*). Tetap bersuara walau lock dimatikan atau dibuka darurat.
@@ -25,10 +28,25 @@ Setelah mengunduh, cocokkan hash berkas dengan `SHA256SUMS.txt`:
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash .\Teduh-Setup-1.0.0-Windows-x64.exe -Algorithm SHA256
-Get-FileHash .\Teduh-1.0.0-Android.apk -Algorithm SHA256
+Get-FileHash .\Teduh-Setup-1.0.1-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\Teduh-1.0.1-Android.apk -Algorithm SHA256
 ```
+
+```text
+e682dca6c10d6f77339df823251ae979619d536b05fea8d2976bfe0cd3323a5d  Teduh-Setup-1.0.1-Windows-x64.exe
+32f755eb533cea43c08e0b5fb90fb7a45d47bf6581f6aee5cbad9c2361161a7d  Teduh-1.0.1-Android.apk
+```
+
+Sidik jari sertifikat APK Android (`CN=Teduh`, RSA 4096-bit, SHA-256):
+`33:31:BB:D8:6C:05:5D:EB:F2:9A:33:80:1E:05:C4:E2:A2:13:72:EB:75:B5:EE:D4:35:BD:43:D8:BD:45:32:B3`
 
 ## Catatan Pemasangan
 - **Windows**: Karena installer belum memakai sertifikat Code Signing berbayar (EV), Windows SmartScreen mungkin menampilkan peringatan *"Windows protected your PC"*. Verifikasi hash SHA-256 terlebih dahulu, lalu klik **More info → Run anyway**.
 - **Android**: Aktifkan izin pemasangan dari sumber tidak dikenal, lalu setelah terpasang buka tab **Atur** untuk mengaktifkan izin *Tampil di atas aplikasi lain*, *Alarm tepat waktu*, *Notifikasi*, dan *Tanpa pembatasan baterai*.
+
+## Hak Cipta & Lisensi
+**© 2026 @jbr.iel - Teduh. All Rights Reserved.**
+
+Teduh adalah perangkat lunak berpemilik (*proprietary*). **Gratis untuk penggunaan pribadi & non-komersial.** Tanpa izin tertulis dari @jbr.iel, dilarang mengunggah ulang/menyebarkan ulang berkas, memodifikasi, melakukan rekayasa balik/dekompilasi, mengaku sebagai pemilik, atau menjual ulang Teduh. Silakan bagikan **tautan** resmi repo ini, bukan berkasnya.
+
+Ketentuan lengkap (Indonesia & English): [LICENSE](LICENSE). Kerangka kerja & runtime sumber terbuka di dalamnya (Electron/Chromium, Flutter, dan paket pihak ketiga) tetap tunduk pada lisensinya masing-masing.

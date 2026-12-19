@@ -1,0 +1,81 @@
+Teduh — Lisensi Perangkat Lunak Berpemilik (Proprietary License)
+© 2026 @jbr.iel - Teduh. All Rights Reserved.
+
+==============================================================================
+BAHASA INDONESIA
+==============================================================================
+
+Teduh (aplikasi Windows Desktop dan Android, termasuk kode, desain, ikon,
+teks, dan berkas installer) adalah karya berhak cipta milik @jbr.iel - Teduh.
+Seluruh hak dilindungi.
+
+1. Izin penggunaan
+   Anda boleh mengunduh, memasang, dan menggunakan Teduh secara GRATIS untuk
+   keperluan pribadi dan non-komersial.
+
+2. Larangan
+   Tanpa izin tertulis sebelumnya dari @jbr.iel, Anda DILARANG:
+   a. menyebarkan ulang atau mengunggah ulang (re-upload) Teduh atau berkas
+      installer-nya ke situs, toko aplikasi, grup, atau layanan lain;
+   b. mengubah, memodifikasi, atau membuat karya turunan dari Teduh;
+   c. melakukan rekayasa balik (reverse engineering), dekompilasi, atau
+      membongkar aplikasi, kecuali sejauh diizinkan secara tegas oleh hukum;
+   d. mengaku sebagai pembuat atau pemilik Teduh, atau menghapus pemberitahuan
+      hak cipta ini;
+   e. menjual, menyewakan, atau menggunakan Teduh untuk tujuan komersial.
+
+   Silakan bagikan TAUTAN resmi unduhan (GitHub Releases / Google Drive resmi),
+   bukan berkasnya.
+
+3. Komponen pihak ketiga
+   Teduh dibangun di atas kerangka kerja dan runtime sumber terbuka, antara
+   lain Electron/Chromium, Flutter, serta paket pihak ketiga lainnya.
+   Komponen-komponen tersebut tetap tunduk pada lisensinya masing-masing
+   (misalnya LICENSE.electron.txt dan LICENSES.chromium.html pada versi
+   Windows). Lisensi ini tidak membatasi hak Anda atas komponen tersebut.
+
+4. Tanpa jaminan
+   Teduh disediakan "SEBAGAIMANA ADANYA", tanpa jaminan apa pun. Pembuat tidak
+   bertanggung jawab atas kerugian yang timbul dari penggunaan aplikasi ini.
+
+Pelanggaran terhadap ketentuan di atas otomatis mengakhiri izin penggunaan
+Anda. Untuk izin tertulis atau kerja sama, hubungi @jbr.iel.
+
+==============================================================================
+ENGLISH
+==============================================================================
+
+Teduh (the Windows Desktop and Android applications, including their code,
+design, icons, text, and installer files) is copyrighted work owned by
+@jbr.iel - Teduh. All rights reserved.
+
+1. Permission
+   You may download, install, and use Teduh FREE OF CHARGE for personal,
+   non-commercial purposes.
+
+2. Restrictions
+   Without prior written permission from @jbr.iel, you may NOT:
+   a. redistribute or re-upload Teduh or its installer files to any website,
+      app store, group, or other service;
+   b. modify, alter, or create derivative works of Teduh;
+   c. reverse engineer, decompile, or disassemble the application, except to
+      the extent expressly permitted by applicable law;
+   d. claim authorship or ownership of Teduh, or remove this copyright notice;
+   e. sell, rent, or otherwise use Teduh for commercial purposes.
+
+   Please share the official download LINK (GitHub Releases / official Google
+   Drive), not the files themselves.
+
+3. Third-party components
+   Teduh is built on open-source frameworks and runtimes, including
+   Electron/Chromium, Flutter, and other third-party packages. Those
+   components remain subject to their respective licenses (e.g.
+   LICENSE.electron.txt and LICENSES.chromium.html in the Windows build).
+   This license does not restrict your rights to those components.
+
+4. No warranty
+   Teduh is provided "AS IS", without warranty of any kind. The author is not
+   liable for any damages arising from the use of this application.
+
+Any breach of these terms automatically terminates your permission to use
+Teduh. For written permission or collaboration, contact @jbr.iel.
