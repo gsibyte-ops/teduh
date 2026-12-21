@@ -2,18 +2,26 @@
 
 Aplikasi pendamping ibadah, kesehatan, dan disiplin harian lintas platform (**Windows Desktop** & **Android**) yang ringan, **100% offline-ready**, dan bertema **Optical Liquid Glass**.
 
-## Unduh Rilis Resmi (`v1.0.1`)
+## Unduh Rilis Resmi (`v1.0.2`)
 
 Buka halaman **[Releases](https://github.com/gsibyte-ops/teduh/releases/latest)** untuk mengunduh:
 
 | Platform | File | Ukuran | Catatan |
 | --- | --- | --- | --- |
-| **Windows 10/11 (64-bit)** | `Teduh-Setup-1.0.1-Windows-x64.exe` | 138.6 MB | Installer GUI native (default `D:\Teduh`, System Tray auto-start, uninstaller aman) |
-| **Android 8.0+ (ARM 32/64-bit)** | `Teduh-1.0.1-Android.apk` | 40.8 MB | Ditandatangani dengan sertifikat rilis RSA 4096-bit, Mode Ringan 60fps bawaan (ramah RAM 4 GB) |
+| **Windows 10/11 (64-bit)** | `Teduh-Setup-1.0.2-Windows-x64.exe` | 138.6 MB | Installer GUI native (default `D:\Teduh`, System Tray auto-start, uninstaller aman) |
+| **Android 8.0+ (ARM 32/64-bit)** | `Teduh-1.0.2-Android.apk` | 40.9 MB | Ditandatangani dengan sertifikat rilis RSA 4096-bit, Mode Ringan 60fps bawaan (ramah RAM 4 GB) |
 | **Verifikasi Integritas** | `SHA256SUMS.txt` | — | Checksum SHA-256 resmi kedua berkas |
 | **Panduan & Lisensi** | `PANDUAN-INSTALASI-TEDUH.txt`, `LICENSE.txt` | — | Langkah instalasi lengkap & ketentuan penggunaan |
 
-**Mirror Alternatif (Google Drive):** [Unduh Teduh v1.0.1 via Google Drive](https://drive.google.com/drive/folders/1eMFb6fI-rK6kKp6TObYXq2uPbW1Gsh5m?usp=sharing) — berkas identik; cocokkan SHA-256 di bawah.
+**Mirror Alternatif (Google Drive):** [Unduh Teduh v1.0.2 via Google Drive](https://drive.google.com/drive/folders/1eMFb6fI-rK6kKp6TObYXq2uPbW1Gsh5m?usp=sharing) — berkas identik; cocokkan SHA-256 di bawah.
+
+## What's New in v1.0.2
+Berdasarkan masukan penonton (`odyaditya45`) yang tinggal di zona WITA:
+- **Deteksi lokasi otomatis via GPS** (Windows & Android), kota terdekat dicari offline (Haversine), tanpa mengirim koordinat ke server.
+- **WIB / WITA / WIT akurat mengikuti koordinat**, bukan jam perangkat, termasuk batas rawan seperti Banyuwangi (WIB) vs Gilimanuk (WITA).
+- **Dropdown kota tersinkron** dengan hasil GPS.
+- **Anti adzan ganda**: jadwal sholat memakai satu sumber kebenaran sehingga adzan & Adzan Lock tidak terpicu dua kali.
+- Kota baru: Palangka Raya, Palu, Kendari, Ternate, Sorong.
 
 ## Fitur Utama
 - **Adzan Lock & Suara Adzan 100% Offline**: Jadwal sholat akurat standar **Kemenag RI** (Subuh 20°, Isya 18°, Ashar Syafi'i, Ihtiyat +2 menit, Imsak −10 menit). Suara Adzan Subuh khusus (*Mishary Rashid Al-Afasy* dengan *"Ash-shalatu khairum minan naum"*) & Adzan Reguler (*Makkah*). Tetap bersuara walau lock dimatikan atau dibuka darurat.
@@ -28,13 +36,13 @@ Setelah mengunduh, cocokkan hash berkas dengan `SHA256SUMS.txt`:
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash .\Teduh-Setup-1.0.1-Windows-x64.exe -Algorithm SHA256
-Get-FileHash .\Teduh-1.0.1-Android.apk -Algorithm SHA256
+Get-FileHash .\Teduh-Setup-1.0.2-Windows-x64.exe -Algorithm SHA256
+Get-FileHash .\Teduh-1.0.2-Android.apk -Algorithm SHA256
 ```
 
 ```text
-e682dca6c10d6f77339df823251ae979619d536b05fea8d2976bfe0cd3323a5d  Teduh-Setup-1.0.1-Windows-x64.exe
-32f755eb533cea43c08e0b5fb90fb7a45d47bf6581f6aee5cbad9c2361161a7d  Teduh-1.0.1-Android.apk
+6f6a53de93aef4ba557d921f97ed5cda7d87cb2f8bdf32e70cf7e2643d17f8e7  Teduh-Setup-1.0.2-Windows-x64.exe
+7428322b3e8465e07458c032eb12e4cbf460d2a258315c9b8d844e1de57ff072  Teduh-1.0.2-Android.apk
 ```
 
 Sidik jari sertifikat APK Android (`CN=Teduh`, RSA 4096-bit, SHA-256):
